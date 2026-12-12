@@ -16,7 +16,6 @@ Master's student in *Information Systems & Intelligent Systems* at **INSEA**, Ra
 | [ImportFlow](https://github.com/saad-aboulhoda/importflow) | CSV import service that survives crashes: batches commit with their checkpoint, so jobs resume without duplicates | Java 21 · Spring Boot · PostgreSQL · Testcontainers |
 | [SDM](https://github.com/saad-aboulhoda/sdm) | Desktop download manager: parallel segmented downloads, persistent queue, speed limit, browser extension | Electron · TypeScript · React · InversifyJS |
 | [EduSync](https://github.com/saad-aboulhoda/edusync-student-android-app) | Student and [teacher](https://github.com/saad-aboulhoda/edusync-teacher-android-app) Android apps for a school platform, built during my ECIG internship | Kotlin · MVVM · Hilt · Retrofit |
-| [Harbor Lane Community Kitchen](https://github.com/saad-aboulhoda/harbor-lane-community-kitchen) | Salesforce app for a nonprofit: capacity rules, participant view, data import | Apex · LWC |
 
 ## Experience
 
