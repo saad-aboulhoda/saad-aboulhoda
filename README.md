@@ -13,6 +13,7 @@ Master's student in *Information Systems & Intelligent Systems* at **INSEA**, Ra
 |---|---|---|
 | [Consumption Agent](https://github.com/saad-aboulhoda/consumption-agent) | AI agent that answers questions about electricity use from IoT sensor data, with charts and PDF reports. LLM-written SQL runs through a validator **and** a read-only connection | Spring AI · Azure OpenAI · MQTT · SQLite |
 | [Movie Semantic Search](https://github.com/saad-aboulhoda/movie-semantic-search) | Search movies by meaning. A daily pipeline cleans the TMDB dataset, embeds it and stores it in pgvector | Python · Airflow · Azure OpenAI · pgvector |
+| [Campings Maroc](https://github.com/saad-aboulhoda/campings-maroc) | Campsite booking platform for Morocco: search, booking, payments and host tools. A unique key per unit and night makes double bookings impossible, even under concurrent requests. [Angular client](https://github.com/saad-aboulhoda/campings-maroc-frontend) | Spring Boot microservices · Keycloak · Kafka · PostgreSQL · Angular |
 | [ImportFlow](https://github.com/saad-aboulhoda/importflow) | CSV import service that survives crashes: batches commit with their checkpoint, so jobs resume without duplicates | Java 21 · Spring Boot · PostgreSQL · Testcontainers |
 | [SDM](https://github.com/saad-aboulhoda/sdm) | Desktop download manager: parallel segmented downloads, persistent queue, speed limit, browser extension | Electron · TypeScript · React · InversifyJS |
 | [EduSync](https://github.com/saad-aboulhoda/edusync-student-android-app) | Student and [teacher](https://github.com/saad-aboulhoda/edusync-teacher-android-app) Android apps for a school platform, built during my ECIG internship | Kotlin · MVVM · Hilt · Retrofit |
@@ -31,7 +32,7 @@ Digitized 5 school workflows on a PHP/Slim REST API and MySQL, with an admin por
 |---|---|
 | Languages | Java · TypeScript · JavaScript · Kotlin · PHP · Python · SQL · Shell |
 | AI & data | Spring AI · LangChain · Azure OpenAI · embeddings · pgvector · tool calling · Apache Airflow · Jupyter |
-| Backend & APIs | Spring Boot · Spring Cloud (Eureka, OpenFeign) · Resilience4j · JPA/Hibernate · REST APIs · gRPC · JWT · OAuth2 · Express.js · NestJS · Laravel · Slim |
+| Backend & APIs | Spring Boot · Spring Cloud (Eureka, OpenFeign) · Resilience4j · JPA/Hibernate · REST APIs · gRPC · JWT · OAuth2 · Keycloak · Express.js · NestJS · Laravel · Slim |
 | Databases | PostgreSQL · MySQL · Oracle AI Database · Redis · MongoDB · SQLite · Firebase |
 | Messaging & architecture | Microservices · Event-Driven Architecture · Kafka · Azure Service Bus · MQTT · MVC · MVVM |
 | Cloud & DevOps | Azure (Container Apps, Storage) · AWS · Docker · Kubernetes · Serverless · GitHub Actions · Jenkins |
