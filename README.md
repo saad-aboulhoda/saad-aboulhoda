@@ -44,5 +44,4 @@ Digitized 5 school workflows on a PHP/Slim REST API and MySQL, with an admin por
 ## Get in touch
 
 - [LinkedIn](https://www.linkedin.com/in/saad-aboulhoda)
-- saad@aboulhoda.me
 - [aboulhoda.web.app](https://aboulhoda.web.app)
